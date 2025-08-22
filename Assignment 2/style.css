@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.henny-penny-regular{
+    font-family: "Henny Penny",system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header{
+    display: flex;
+    justify-content: space-between; /* pushes logo left, nav right*
+    /* aligns vertically */align-items: center;
+    background-color: beige;
+}
+header nav ul{
+    display: flex;
+    gap: 20px;
+    padding-right: 20px;
+    list-style: none;
+}
+header nav ul a{
+    text-decoration: none;
+    color: aqua;
+    font-weight: bold;
+}
+main{
+    background: linear-gradient(rgba(238, 130, 20, 0.6), rgba(25, 130, 20, 0.6)), url();
+}
+.logo img{
+    height: 100px;
+    border-radius: 50%;
+    padding: 5%;
+}
+main h1{
+    color: rgb(238, 174, 14);
+    -webkit-text-stroke: 0.2px black;
+}
+footer{
+    background-color: aqua;
+    padding-top: 10px;
+    padding-bottom: 25px;
+    color: blanchedalmond;
+    text-align: center;
+}
